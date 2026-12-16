@@ -1,11 +1,19 @@
 {
     "name": "Applejin0105.UIFx.Editor",
-	"references": [
-		"Applejin0105.UIFx",
-		"UnityEngine.UI"
-	],
+    "rootNamespace": "Applejin0105.UIFx.Editor",
+    "references": [
+        "Applejin0105.UIFx",
+        "UnityEngine.UI"
+    ],
     "includePlatforms": [
         "Editor"
     ],
-    "excludePlatforms": []
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
 }
