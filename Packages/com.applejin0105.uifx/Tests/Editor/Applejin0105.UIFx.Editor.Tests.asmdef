@@ -1,0 +1,14 @@
+{
+    "name": "Applejin0105.UIFx.Editor.Tests",
+    "references": [
+        "Applejin0105.UIFx.Editor",
+        "Applejin0105.UIFx"
+    ],
+    "optionalUnityReferences": [
+        "TestAssemblies"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": []
+}

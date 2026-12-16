@@ -1,0 +1,11 @@
+{
+    "name": "Applejin0105.UIFx.Editor",
+	"references": [
+		"Applejin0105.UIFx",
+		"UnityEngine.UI"
+	],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": []
+}

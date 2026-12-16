@@ -1,0 +1,17 @@
+{
+    "name": "Applejin0105.UIFx",
+    "rootNamespace": "Applejin0105.UIFx",
+	"references": [
+		"UnityEngine.UI",
+		"Unity.TextMeshPro"
+	],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
