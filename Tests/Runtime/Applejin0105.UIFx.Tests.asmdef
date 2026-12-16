@@ -1,0 +1,11 @@
+{
+    "name": "Applejin0105.UIFx.Tests",
+    "references": [
+        "Applejin0105.UIFx"
+    ],
+    "optionalUnityReferences": [
+        "TestAssemblies"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": []
+}
