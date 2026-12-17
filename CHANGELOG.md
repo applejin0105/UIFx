@@ -1,11 +1,6 @@
-# Changelog
-All notable changes to this package will be documented in this file.
-
-The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
-and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
-
-## [0.1.0] - 2026-12-16
-
-### This is the first release of *\<UIFx\>*.
-
-*Short description of this release*
+## [0.1.0] - 2026-12-17
+### Added
+- 버튼: CompoundButton, UIButtonEffect, ButtonConfig
+- UI 효과와 카메라 효과(CameraMove, CameraShake)
+- ShowIf, DynamicFillOrigin 속성
+- AudioClip 기반 UI 효과음: SfxCue, UISfx, UISfxPlayer

@@ -4,7 +4,7 @@
   "version": "0.1.0",
   "unity": "6000.3",
   "unityRelease": "0f1",
-  "description": "Replace this with your own description of the package. \n\nFor best results, use this text to summarize: \n\u25aa What the package does \n\u25aa How it can benefit the user \n\nNote: Special formatting characters are supported, including line breaks ('\\n') and bullets ('\\u25AA').",
+  "description": "UIFx for Unity by kjj",
   "dependencies": {
     "com.unity.ugui": "2.0.0",
     "com.unity.modules.audio": "1.0.0"
@@ -14,8 +14,8 @@
     "url": "https://jongjinportfolio.com/",
     "email": "applejin0105@gmail.com"
   },
-  "changelogUrl": "https://github.com/applejin0105/UIFx/blob/main/README.md",
-  "documentationUrl": "https://github.com/applejin0105/UIFx/blob/main/README.md",
-  "licensesUrl": "https://github.com/applejin0105/UIFx/blob/main/LICENSE",
+  "changelogUrl": "https://github.com/applejin0105/UIFx/blob/upm/CHANGELOG.md",
+  "documentationUrl": "https://github.com/applejin0105/UIFx#readme",
+  "licensesUrl": "https://github.com/applejin0105/UIFx/blob/upm/LICENSE.md",
   "hideInEditor": false
 }
