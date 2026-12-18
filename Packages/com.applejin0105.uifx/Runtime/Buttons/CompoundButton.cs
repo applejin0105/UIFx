@@ -18,7 +18,7 @@ namespace Applejin0105.UIFx.Buttons
 
         private Coroutine _effectCoroutine;
 
-        // [추가] Normal 모드에서 무한 회전을 담당할 독립 코루틴들을 추적
+        // Normal 모드에서 무한 회전을 담당할 독립 코루틴들을 추적
         private readonly List<Coroutine> _activeLoopCoroutines = new();
 
         private ButtonConfig? _overrideConfig;
@@ -324,7 +324,7 @@ namespace Applejin0105.UIFx.Buttons
                     gStates[i].StartScale = gStates[i].TargetRect.localScale;
                     gStates[i].TargetScale = rState.scale;
 
-                    // [추가] Normal 회전 로직 초기화
+                    // Normal 회전 로직 초기화
                     if (rState.useRotation)
                     {
                         if (rState.isRotationLoop)
@@ -402,7 +402,7 @@ namespace Applejin0105.UIFx.Buttons
                     {
                         st.TargetRect.localScale = Vector3.Lerp(st.StartScale, st.TargetScale, t);
 
-                        // [추가] Normal 비루프 회전 보간 처리
+                        // Normal 비루프 회전 보간 처리
                         if (st.UseRotation)
                         {
                             float rotProgress = st.RotationDuration > 0f
@@ -466,7 +466,7 @@ namespace Applejin0105.UIFx.Buttons
             }
         }
 
-        // [추가] Normal 모드용 무한 회전 코루틴
+        // Normal 모드용 무한 회전 코루틴
         private IEnumerator InfiniteRotationRoutine(RectTransform target, Vector3 rotationPerCycle, float duration)
         {
             Vector3 speed = rotationPerCycle / duration;
@@ -481,7 +481,7 @@ namespace Applejin0105.UIFx.Buttons
             }
         }
 
-        // [추가] 재생 중인 무한루프 코루틴들을 강제 종료하는 헬퍼 메서드
+        // 재생 중인 무한루프 코루틴들을 강제 종료하는 헬퍼 메서드
         private void StopLoopCoroutines()
         {
             foreach (var c in _activeLoopCoroutines)
@@ -498,7 +498,7 @@ namespace Applejin0105.UIFx.Buttons
 
             if (_effectCoroutine != null) StopCoroutine(_effectCoroutine);
 
-            // [추가] Stop 호출 시 Normal 모드의 무한 회전 코루틴 즉시 종료
+            // Stop 호출 시 Normal 모드의 무한 회전 코루틴 즉시 종료
             StopLoopCoroutines();
 
             if (snapToEnd && defaultConfig.graphicSettings != null)
